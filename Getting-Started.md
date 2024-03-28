@@ -55,6 +55,4 @@ Now you can put down enemy forces as per your mission design and test your missi
 * Respawn location (yes, kill yourself:)
 * Simplex support assets (you need to carry the AN/PRC 77 radio)
 * Ability to start Zeus
-* Call signs for all squads (go to the map and check the squad number at the top right)
-
-
+* Call signs for all squads (slotting screen and go to the map and check the squad number at the top right)
