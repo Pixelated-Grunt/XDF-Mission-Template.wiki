@@ -58,3 +58,5 @@ Now you can put down enemy forces as per your mission design and test your missi
 * Simplex support assets (you need to carry the AN/PRC 77 radio)
 * Ability to start Zeus
 * Call signs for all squads (slotting screen and go to the map and check the squad number at the top right)
+
+Once you are happy with the mission, you're ready to put the final touches and export it. Check the [next step](https://github.com/Pixelated-Grunt/XDF-Mission-Template/wiki/Fill-in-the-Details).
