@@ -23,6 +23,8 @@ or
 
 `C:\Users\Your_Windows_Username\Documents\Arma 3 - Other Profiles\Name of your Arma 3 profile\mpmissions\`
 
+>**NOTE:** When saving the mission pick a name like XDF_Op_Name, it will keep things consistent on the server.
+
 ## Choose a Starting Point
 Now you can choose the base or a starting point of the game. The Game Master module can be placed anywhere on the map.
 
