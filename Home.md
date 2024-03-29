@@ -1,3 +1,5 @@
 Welcome to the XDF-Mission-Template wiki!
 
-The step by step guide to create a multiplayer mission from scratch and details about the files included in the template repository.
+A step by step guide to create a multiplayer mission from scratch and details about the files included in this template repository.
+
+>This guide is not a tutorial for mission making, scripting or how to use the 3den editor. As you will still need to design your scenario and put enemy forces in.
